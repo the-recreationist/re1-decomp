@@ -1,0 +1,4 @@
+// Symbols for SELECT.EXE (US Director's Cut). Address-based names until purpose is confirmed.
+// Entry stub address from the PS-X EXE header (initial pc 0x800E4D80); the stub jumps to 0x800E0038.
+func_800E0038 = 0x800E0038;
+func_800E4D80 = 0x800E4D80;

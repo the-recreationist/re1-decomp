@@ -1,0 +1,5 @@
+// Symbols for PROLOGUE.EXE (US Director's Cut). Address-based names until purpose is confirmed.
+// Entry stub address from the PS-X EXE header (initial pc 0x800E02B4).
+func_800E0000 = 0x800E0000;
+func_800E02AC = 0x800E02AC;
+func_800E02B4 = 0x800E02B4;

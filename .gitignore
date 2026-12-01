@@ -1,0 +1,44 @@
+# Game data must never be committed (docs/ASSETS_AND_LEGAL.md).
+# All game files live in game/ (disc image, extracted files, original executables).
+/game/
+
+# Private notes: never committed, backed up to the NAS.
+/private/
+
+# Disc image and archive file types, anywhere in the tree.
+*.bin
+*.cue
+*.iso
+*.img
+*.chd
+*.ccd
+*.sub
+*.mdf
+*.mds
+*.ecm
+*.pbp
+*.7z
+*.zip
+*.rar
+
+# Original PS1 executables and overlays (names like SLUS_005.51 and *.EXE), anywhere.
+SLUS_*
+*.EXE
+*.exe
+
+# Generated from the game by splat and the build: contains game code and data.
+/asm/
+/assets/
+/build/
+/expected/
+*.o
+*.elf
+*.map
+
+# Python and editor clutter.
+__pycache__/
+*.pyc
+.venv/
+
+# Scratch area for proposals and experiments (may contain game-derived output).
+/scratch/

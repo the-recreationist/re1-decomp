@@ -1,0 +1,51 @@
+# splat config: SLUS_005.51, the main program of Resident Evil Director's Cut (US, SLUS-00551). Phase 2.
+# Layout evidence (docs/KNOWLEDGE.md "Phase 2: main program"):
+#   - entry point 0x8005EF34 is Sony's start-up routine: it clears 0x800AE090-0x800BA328 (bss),
+#     sets $gp to 0x800AE090, and calls into the game;
+#   - first function prologue at 0x80011CA0; everything before it is read-only data
+#     (strings and jump tables); last function return at 0x8008AAC4 (+ delay slot), so code
+#     ends at 0x8008AACC; jump tables (data) follow;
+#   - no instruction in the code reads or writes memory through $gp, so no gp_value.
+name: SLUS_005.51
+sha1: f01522d6cad5141bb715d4057d64314a9343a3a0
+options:
+  basename: main
+  base_path: ../..
+  target_path: game/extracted/SLUS_005.51
+  platform: psx
+  compiler: GCC
+  asm_path: asm/us_dc/main
+  src_path: src/us_dc/main
+  build_path: build/us_dc/main
+  ld_script_path: build/us_dc/main/main.ld
+  elf_path: build/us_dc/main/main.elf
+  find_file_boundaries: False
+  use_legacy_include_asm: False
+  section_order: [".rodata", ".text", ".data", ".bss"]
+  subalign: 4
+  symbol_addrs_path:
+    - config/us_dc/symbols/main.txt
+  create_undefined_syms_auto: True
+  undefined_syms_auto_path: build/us_dc/main/undefined_syms_auto.txt
+  create_undefined_funcs_auto: True
+  undefined_funcs_auto_path: build/us_dc/main/undefined_funcs_auto.txt
+
+segments:
+  - name: header
+    type: header
+    start: 0x0
+
+  - name: main
+    type: code
+    start: 0x800
+    vram: 0x80010000
+    align: 4
+    subsegments:
+      # 0x80010000-0x80011C9F: read-only data (Sony debug strings, jump tables).
+      - [0x800, rodata, main]
+      # 0x80011CA0-0x8008AACB: code (Capcom and Sony library code; split into files later).
+      - [0x24A0, asm, main]
+      # 0x8008AACC-0x800AE7FF: data. The last 0x770 bytes (from 0x800AE090) lie inside the area
+      # the start-up routine clears (bss); they are zero in the file and kept as data here.
+      - [0x7B2CC, data, main_data]
+  - [0x9F000]

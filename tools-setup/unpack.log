@@ -1,0 +1,100 @@
+checksums OK
+== gcc-2.5.7-psx.tar.gz -> ~/re1-tools/gcc/gcc-2.5.7-psx (5 entries)
+cc1
+cc1plus
+cpp
+g++
+gcc
+== gcc-2.6.0-psx.tar.gz -> ~/re1-tools/gcc/gcc-2.6.0-psx (5 entries)
+cc1
+cc1plus
+cpp
+g++
+gcc
+== gcc-2.6.3-psx.tar.gz -> ~/re1-tools/gcc/gcc-2.6.3-psx (5 entries)
+cc1
+cc1plus
+cpp
+g++
+gcc
+== gcc-2.7.2-psx.tar.gz -> ~/re1-tools/gcc/gcc-2.7.2-psx (5 entries)
+cc1
+cc1plus
+cpp
+g++
+gcc
+== gcc-2.7.2-cdk.tar.gz -> ~/re1-tools/gcc/gcc-2.7.2-cdk (5 entries)
+cc1
+cc1plus
+cpp
+g++
+gcc
+== gcc-2.8.0-psx.tar.gz -> ~/re1-tools/gcc/gcc-2.8.0-psx (5 entries)
+cc1
+cc1plus
+cpp
+g++
+gcc
+== gcc-2.8.1-psx.tar.gz -> ~/re1-tools/gcc/gcc-2.8.1-psx (5 entries)
+cc1
+cc1plus
+cpp
+g++
+gcc
+== gcc-2.91.66-psx.tar.gz -> ~/re1-tools/gcc/gcc-2.91.66-psx (5 entries)
+cc1
+cc1plus
+cpp
+g++
+gcc
+== gcc-2.95.2-psx.tar.gz -> ~/re1-tools/gcc/gcc-2.95.2-psx (5 entries)
+cc1
+cc1plus
+cpp
+g++
+gcc
+== cc1-psx-26.tar.gz -> ~/re1-tools/gcc/cc1-psx-26 (1 entries)
+cc1-psx-26
+== maspsx-2ef6e9cd.tar.gz -> ~/re1-tools/src/maspsx (78 entries)
+maspsx-2ef6e9cdd32a08d63955bd1982cb07d2c9e912fc/
+maspsx-2ef6e9cdd32a08d63955bd1982cb07d2c9e912fc/.coveragerc
+maspsx-2ef6e9cdd32a08d63955bd1982cb07d2c9e912fc/.github/
+maspsx-2ef6e9cdd32a08d63955bd1982cb07d2c9e912fc/.github/workflows/
+maspsx-2ef6e9cdd32a08d63955bd1982cb07d2c9e912fc/.github/workflows/black.yaml
+== m2c-c632946b.tar.gz -> ~/re1-tools/src/m2c (1720 entries)
+m2c-c632946b8cfbe8fce442b522dba92dfa72f1f317/
+m2c-c632946b8cfbe8fce442b522dba92dfa72f1f317/.github/
+m2c-c632946b8cfbe8fce442b522dba92dfa72f1f317/.github/workflows/
+m2c-c632946b8cfbe8fce442b522dba92dfa72f1f317/.github/workflows/pages.yml
+m2c-c632946b8cfbe8fce442b522dba92dfa72f1f317/.github/workflows/python-app.yml
+== asm-differ-0dd09af8.tar.gz -> ~/re1-tools/src/asm-differ (19 entries)
+asm-differ-0dd09af8f8008f1f880327cf0aca3b26d2562ea2/
+asm-differ-0dd09af8f8008f1f880327cf0aca3b26d2562ea2/.github/
+asm-differ-0dd09af8f8008f1f880327cf0aca3b26d2562ea2/.github/workflows/
+asm-differ-0dd09af8f8008f1f880327cf0aca3b26d2562ea2/.github/workflows/black.yml
+asm-differ-0dd09af8f8008f1f880327cf0aca3b26d2562ea2/.github/workflows/check-poetry-lock.yml
+== decomp-permuter-860b6d95.tar.gz -> ~/re1-tools/src/decomp-permuter (287 entries)
+decomp-permuter-860b6d95b5350c2677c89b0c195c7bf3bb6bad0b/
+decomp-permuter-860b6d95b5350c2677c89b0c195c7bf3bb6bad0b/.github/
+decomp-permuter-860b6d95b5350c2677c89b0c195c7bf3bb6bad0b/.github/workflows/
+decomp-permuter-860b6d95b5350c2677c89b0c195c7bf3bb6bad0b/.github/workflows/systray.yml
+decomp-permuter-860b6d95b5350c2677c89b0c195c7bf3bb6bad0b/.gitignore
+== mkpsxiso-2.30-Linux.zip -> ~/re1-tools/mkpsxiso (9 entries)
+mkpsxiso-2.30-Linux/bin/
+mkpsxiso-2.30-Linux/bin/mkpsxiso
+mkpsxiso-2.30-Linux/bin/dumpsxiso
+mkpsxiso-2.30-Linux/share/
+mkpsxiso-2.30-Linux/share/doc/
+== ghidra_12.2_PUBLIC_20261016.zip -> ~/re1-tools/ghidra (6823 entries)
+ghidra_12.2_PUBLIC/
+ghidra_12.2_PUBLIC/GettingStarted.html
+ghidra_12.2_PUBLIC/GettingStarted.md
+ghidra_12.2_PUBLIC/LICENSE
+ghidra_12.2_PUBLIC/bom.json
+== ghidra_12.2_PUBLIC_20261129_ghidra_psx_ldr.zip -> ~/re1-tools/ghidra-ext (495 entries)
+ghidra_psx_ldr/
+ghidra_psx_ldr/extension.properties
+ghidra_psx_ldr/lib/
+ghidra_psx_ldr/lib/ghidra_psx_ldr.jar
+ghidra_psx_ldr/Module.manifest
+UNPACK DONE

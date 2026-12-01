@@ -1,0 +1,4 @@
+// Symbols for STAGE7.EXE (US Director's Cut). Address-based names until purpose is confirmed.
+// Entry stub address from the PS-X EXE header (initial pc 0x8012A750); the stub jumps to 0x80105654.
+func_80105654 = 0x80105654;
+func_8012A750 = 0x8012A750;

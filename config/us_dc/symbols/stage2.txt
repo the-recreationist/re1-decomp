@@ -1,0 +1,4 @@
+// Symbols for STAGE2.EXE (US Director's Cut). Address-based names until purpose is confirmed.
+// Entry stub address from the PS-X EXE header (initial pc 0x80120744); the stub jumps to 0x801055D0.
+func_801055D0 = 0x801055D0;
+func_80120744 = 0x80120744;

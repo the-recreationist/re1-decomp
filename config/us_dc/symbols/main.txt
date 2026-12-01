@@ -1,0 +1,5 @@
+// Symbols for SLUS_005.51 (US Director's Cut main program). Address-based names until purpose is confirmed.
+// Entry point from the PS-X EXE header (initial pc 0x8005EF34). GUESS: Sony start-up code (it clears
+// bss 0x800AE090-0x800BA328 and sets $gp); to be confirmed by signature matching in phase 4.
+func_8005EF34 = 0x8005EF34;
+func_80011CA0 = 0x80011CA0;

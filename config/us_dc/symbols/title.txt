@@ -1,0 +1,4 @@
+// Symbols for TITLE.EXE (US Director's Cut). Address-based names until purpose is confirmed.
+// Entry stub address from the PS-X EXE header (initial pc 0x800E16B8); the stub jumps to 0x800E0064.
+func_800E0064 = 0x800E0064;
+func_800E16B8 = 0x800E16B8;

@@ -1,0 +1,4 @@
+// Symbols for STAGE5.EXE (US Director's Cut). Address-based names until purpose is confirmed.
+// Entry stub address from the PS-X EXE header (initial pc 0x8012C0DC); the stub jumps to 0x8010563C.
+func_8010563C = 0x8010563C;
+func_8012C0DC = 0x8012C0DC;

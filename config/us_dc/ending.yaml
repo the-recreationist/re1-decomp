@@ -1,0 +1,45 @@
+# splat config: ENDING.EXE, Resident Evil Director's Cut (US, SLUS-00551). Phase 2.
+# See docs/KNOWLEDGE.md "Phase 2 pilot".
+name: ENDING.EXE
+sha1: cf9346afa4b952d43702ecac2634805169209924
+options:
+  basename: ending
+  base_path: ../..
+  target_path: game/extracted/PSX/PROG2/ENDING.EXE
+  platform: psx
+  compiler: GCC
+  asm_path: asm/us_dc/ending
+  src_path: src/us_dc/ending
+  build_path: build/us_dc/ending
+  ld_script_path: build/us_dc/ending/ending.ld
+  elf_path: build/us_dc/ending/ending.elf
+  find_file_boundaries: False
+  use_legacy_include_asm: False
+  section_order: [".rodata", ".text", ".data", ".bss"]
+  subalign: 4
+  symbol_addrs_path:
+    - config/us_dc/symbols/ending.txt
+  create_undefined_syms_auto: True
+  undefined_syms_auto_path: build/us_dc/ending/undefined_syms_auto.txt
+  create_undefined_funcs_auto: True
+  undefined_funcs_auto_path: build/us_dc/ending/undefined_funcs_auto.txt
+
+segments:
+  - name: header
+    type: header
+    start: 0x0
+
+  - name: ending
+    type: code
+    start: 0x800
+    vram: 0x800E0000
+    align: 4
+    subsegments:
+      # 0x800E0000-0x800E008B: read-only data before the code (the entry stub jumps to 0x800E008C).
+      - [0x800, rodata, ending]
+      # 0x800E008C-0x800E5BD7: code, ending with the entry stub at 0x800E5BC8
+      # (sets $gp to 0x800E5EBC, inside the data, then jumps to 0x800E008C).
+      - [0x88C, asm, ending]
+      # 0x800E5BD8 onward: data.
+      - [0x63D8, data, ending_data]
+  - [0x6800]

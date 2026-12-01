@@ -1,0 +1,70 @@
+PASS  mipsel as
+      GNU assembler (GNU Binutils for Ubuntu) 2.42
+      Copyright (C) 2024 Free Software Foundation, Inc.
+PASS  mipsel ld
+      GNU ld (GNU Binutils for Ubuntu) 2.42
+      Copyright (C) 2024 Free Software Foundation, Inc.
+PASS  mipsel objdump
+      GNU objdump (GNU Binutils for Ubuntu) 2.42
+      Copyright (C) 2024 Free Software Foundation, Inc.
+PASS  mipsel cpp
+      mipsel-linux-gnu-cpp (Ubuntu 12.4.0-2ubuntu1~24.04) 12.4.0
+      Copyright (C) 2022 Free Software Foundation, Inc.
+PASS  python venv
+      Python 3.12.3
+PASS  git
+      git version 2.43.0
+PASS  make
+      GNU Make 4.3
+      Built for x86_64-pc-linux-gnu
+PASS  java
+      openjdk version "25.0.5.1" 2026-11-17
+      OpenJDK Runtime Environment (build 25.0.5.1+2-1-24.04.1-Ubuntu)
+PASS  mkpsxiso
+      MKPSXISO 2.30 - PlayStation ISO Image Maker
+      Get the latest version at https://github.com/Lameguy64/mkpsxiso
+PASS  dumpsxiso
+      DUMPSXISO 2.30 - PlayStation ISO dumping tool
+      Get the latest version at https://github.com/Lameguy64/mkpsxiso
+PASS  spimdisasm
+      usage: spimdisasm [-h] [-V]
+                        {disasmdis,singleFileDisasm,elfObjDisasm,rspDisasm} ...
+PASS  splat
+      usage: splat [-h] [-V] {split,create_config,capy} ...
+      
+PASS  maspsx
+      usage: maspsx.py [-h] [--aspsx-version ASPSX_VERSION] [--run-assembler]
+                       [--gnu-as-path GNU_AS_PATH] [--dont-force-G0] [--expand-div]
+PASS  m2c
+      usage: m2c.py [-t mips-ido-c] [--context C_FILE] [-f FN ...] filename [filename ...]
+      
+PASS  asm-differ
+      usage: diff.py [-h] [-o] [-f FILE] [-F REF_FILE] [-e SYMBOL] [-c] [-C]
+                     [-j SECTION] [-L] [--no-line-numbers] [--inlines]
+PASS  decomp-permuter
+      usage: permuter.py [-h] [--help=randomization-passes] [--show-errors]
+                         [--show-timings] [--print-diffs] [--abort-exceptions]
+PASS  objdiff-cli
+      objdiff-cli-linux-x86_64 3.8.3
+PASS  cc1 cc1-psx-26 (compiled test function)
+      GNU C version 2.6.3 [AL 1.1, MM 40] Sony Playstation compiled by GNU C version 15.3.1 20260722 (Red Hat 15.3.1-1).
+PASS  cc1 gcc-2.5.7-psx (compiled test function)
+      GNU C version 2.5.7 [AL 1.1, MM 40] Sony Playstation compiled by GNU C version 9.4.0.
+PASS  cc1 gcc-2.6.0-psx (compiled test function)
+      GNU C version 2.6.0 [AL 1.1, MM 40] Sony Playstation compiled by GNU C version 9.4.0.
+PASS  cc1 gcc-2.6.3-psx (compiled test function)
+      GNU C version 2.6.3 [AL 1.1, MM 40] Sony Playstation compiled by GNU C version 9.4.0.
+PASS  cc1 gcc-2.7.2-cdk (compiled test function)
+      GNU C version cygnus-2.7.2-970404 SN32.3.7.0004 (SonyPSX) compiled by CC.
+PASS  cc1 gcc-2.7.2-psx (compiled test function)
+      GNU C version 2.7.2 [AL 1.1, MM 40] Sony Playstation compiled by GNU C version 9.4.0.
+PASS  cc1 gcc-2.8.0-psx (compiled test function)
+      GNU C version 2.8.0 (mips-sony-psx) compiled by GNU C version 9.4.0.
+PASS  cc1 gcc-2.8.1-psx (compiled test function)
+      GNU C version 2.8.1 (mips-sony-psx) compiled by GNU C version 9.4.0.
+PASS  cc1 gcc-2.91.66-psx (compiled test function)
+      GNU C version egcs-2.91.66 19990314 (egcs-1.1.2 release) (mips-sony-psx) compiled by GNU C version 9.4.0.
+PASS  cc1 gcc-2.95.2-psx (compiled test function)
+      GNU C version 2.95.2 19991024 (release) (mips-sony-psx) compiled by GNU C version 9.4.0.
+PASS  ghidra analyzeHeadless (usage banner printed)
+FAILURES: 0

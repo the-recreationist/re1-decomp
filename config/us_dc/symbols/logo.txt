@@ -1,0 +1,5 @@
+// Symbols for LOGO.EXE (US Director's Cut). Address-based names until purpose is confirmed.
+// The entry stub address comes from the PS-X EXE header (initial pc 0x800E03AC).
+func_800E0000 = 0x800E0000;
+func_800E03A4 = 0x800E03A4;
+func_800E03AC = 0x800E03AC;

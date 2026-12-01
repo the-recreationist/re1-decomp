@@ -1,0 +1,22 @@
+﻿# Release assets: sha256 from the GitHub release API (2026-11-30). Source archives: no upstream hash; pinned by commit.
+https://github.com/Lameguy64/mkpsxiso/releases/download/v2.30/mkpsxiso-2.30-Linux.deb	mkpsxiso-2.30-Linux.deb	80b51302d7637c9eafe48e3f606443c72e6e3c752ec9c8af0f441d44cfea9f9c
+https://github.com/Lameguy64/mkpsxiso/releases/download/v2.30/mkpsxiso-2.30-Linux.zip	mkpsxiso-2.30-Linux.zip	8e387e6db51dee3eb7cb08f4d59293a24c48f58bd541631acf9301d78015a1fc
+https://github.com/decompals/old-gcc/releases/download/0.17/gcc-2.5.7-psx.tar.gz	gcc-2.5.7-psx.tar.gz	0db1fb403c766e51b094354b9a136a6c1f01457aa41ccca28ac457b7cb67d871
+https://github.com/decompals/old-gcc/releases/download/0.17/gcc-2.6.0-psx.tar.gz	gcc-2.6.0-psx.tar.gz	358dac949f0f566af9c6af93bba0d4ac04d56ca9df80c58bd66d81bbb50deceb
+https://github.com/decompals/old-gcc/releases/download/0.17/gcc-2.6.3-psx.tar.gz	gcc-2.6.3-psx.tar.gz	01e6e8c4933414ea3f8d8e3bc766a1f5fafd4fc0110e0b75d1f691bd791989b1
+https://github.com/decompals/old-gcc/releases/download/0.17/gcc-2.7.2-psx.tar.gz	gcc-2.7.2-psx.tar.gz	500a459b3485e885a8d302cac23c2a4632f3900e03a09153f6190699fd723571
+https://github.com/decompals/old-gcc/releases/download/0.17/gcc-2.7.2-cdk.tar.gz	gcc-2.7.2-cdk.tar.gz	42bb0df96db11a9b5d2e23d78bdc962791f40046280d3d360da93fe5eef6f0bb
+https://github.com/decompals/old-gcc/releases/download/0.17/gcc-2.8.0-psx.tar.gz	gcc-2.8.0-psx.tar.gz	1a3c956fe8aea5ebdb251749d95de2c84f023530584d7bd663744b5ec24050b7
+https://github.com/decompals/old-gcc/releases/download/0.17/gcc-2.8.1-psx.tar.gz	gcc-2.8.1-psx.tar.gz	f6f6e883942d4d3289d048236c672e71ed410e546aaae8ff655952f1567e1be0
+https://github.com/decompals/old-gcc/releases/download/0.17/gcc-2.91.66-psx.tar.gz	gcc-2.91.66-psx.tar.gz	f773a0a9659fa4ff74313ac4363d939312e8125675cd09ad9f8c1202f587f1fd
+https://github.com/decompals/old-gcc/releases/download/0.17/gcc-2.95.2-psx.tar.gz	gcc-2.95.2-psx.tar.gz	932ed3669710a82b12570c29c46ff42989b6505b2af10db84d4551d55dfc0b1c
+https://github.com/Xeeynamo/sotn-decomp/releases/download/cc1-psx-26/cc1-psx-26.tar.gz	cc1-psx-26.tar.gz	54ced489116474f83878fc887a7626e3a9af0dcf5870878539f96c4776d7c977
+https://github.com/encounter/objdiff/releases/download/v3.8.3/objdiff-cli-linux-x86_64	objdiff-cli-linux-x86_64	e823ae932a56c68dcd86b68d12f2268c953e0c027402162c8a6dfa6a00d65008
+https://github.com/encounter/objdiff/releases/download/v3.8.3/objdiff-linux-x86_64	objdiff-linux-x86_64	7427ef44b6ffd8f6fe38d857cdd3dd78848f45bc0ee2031c85a0048ec75f3f1c
+https://github.com/encounter/objdiff/releases/download/v3.8.3/objdiff-windows-x86_64.exe	objdiff-windows-x86_64.exe	2c1e8115685024b256caa5d6c2179a30a8850a5a9d99ee11843b5869b516874c
+https://github.com/lab313ru/ghidra_psx_ldr/releases/download/2026.11.29/ghidra_12.2_PUBLIC_20261129_ghidra_psx_ldr.zip	ghidra_12.2_PUBLIC_20261129_ghidra_psx_ldr.zip	64ddc1ade29a398e2001ae81e465bf271d55ab3e8fa456c4a9419f1f28951466
+https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip	ghidra_12.2_PUBLIC_20261016.zip	2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67
+https://codeload.github.com/mkst/maspsx/tar.gz/2ef6e9cdd32a08d63955bd1982cb07d2c9e912fc	maspsx-2ef6e9cd.tar.gz	-
+https://codeload.github.com/matt-kempster/m2c/tar.gz/c632946b8cfbe8fce442b522dba92dfa72f1f317	m2c-c632946b.tar.gz	-
+https://codeload.github.com/simonlindholm/asm-differ/tar.gz/0dd09af8f8008f1f880327cf0aca3b26d2562ea2	asm-differ-0dd09af8.tar.gz	-
+https://codeload.github.com/simonlindholm/decomp-permuter/tar.gz/860b6d95b5350c2677c89b0c195c7bf3bb6bad0b	decomp-permuter-860b6d95.tar.gz	-

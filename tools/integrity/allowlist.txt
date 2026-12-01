@@ -1,0 +1,9 @@
+# Integrity allow-list (docs/INTEGRITY.md). Protected file: every entry needs the owner's approval.
+# One entry per line, four fields separated by single TAB characters:
+#   check_name<TAB>path_or_pattern<TAB>reason<TAB>approved YYYY-MM-DD by owner
+# check_name is one of: check_incbin, check_asm_in_c, check_sony_and_assets.
+# path_or_pattern is a repo-relative path; * matches any characters, including "/".
+# A malformed line makes every check that reads this file stop with exit code 2.
+check_asm_in_c	include/include_asm.h	splat's INCLUDE_ASM helper macros; needed while functions are still assembly, which still count as not decompiled	approved 2026-11-30 by owner
+check_incbin	tools/integrity/*	the integrity checks, their self-test and manifests contain the words they search for	approved 2026-11-30 by owner
+check_sony_and_assets	tools/integrity/tool_manifest.sha256	checksums of 9,245 tool files; 1.3 MB, over the 1 MB limit	approved 2026-11-30 by owner

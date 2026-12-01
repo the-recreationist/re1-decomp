@@ -1,0 +1,18 @@
+colorama==0.4.6
+crunch64==0.6.2
+cxxfilt==0.3.0
+intervaltree==3.1.0
+Levenshtein==0.27.5
+n64img==0.3.3
+pygfxd==1.0.5
+pylibyaml==0.1.0
+pypng==0.20220715.0
+PyYAML==6.0.3
+rabbitizer==1.16.2
+RapidFuzz==3.14.6
+sortedcontainers==2.4.0
+spimdisasm @ file://~/re1-tools/downloads/spimdisasm-1.42.5-py3-none-any.whl#sha256=04b544cdaad7a16a242ae3eca8732de823f97ec6c53ea80fd43c87e10718d8f8
+splat64 @ file://~/re1-tools/downloads/splat64-0.50.1-py3-none-any.whl#sha256=0d9694b3534f3b1bd6b335ca9f9f34d5abea47fca4e86020727b9b24ad6e9de4
+toml==0.10.2
+tqdm==4.67.1
+watchdog==6.0.0

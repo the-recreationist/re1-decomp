@@ -1,0 +1,44 @@
+# splat config: PROLOGUE.EXE, Resident Evil Director's Cut (US, SLUS-00551). Phase 2 pilot.
+# Same layout as LOGO.EXE; see docs/KNOWLEDGE.md "Phase 2 pilot".
+name: PROLOGUE.EXE
+sha1: fd8c787c3b681b5a1b1c4be6787e728c3ca4bf1a
+options:
+  basename: prologue
+  base_path: ../..
+  target_path: game/extracted/PSX/PROG2/PROLOGUE.EXE
+  platform: psx
+  compiler: GCC
+  asm_path: asm/us_dc/prologue
+  src_path: src/us_dc/prologue
+  build_path: build/us_dc/prologue
+  ld_script_path: build/us_dc/prologue/prologue.ld
+  elf_path: build/us_dc/prologue/prologue.elf
+  find_file_boundaries: False
+  use_legacy_include_asm: False
+  section_order: [".rodata", ".text", ".data", ".bss"]
+  subalign: 4
+  symbol_addrs_path:
+    - config/us_dc/symbols/prologue.txt
+  create_undefined_syms_auto: True
+  undefined_syms_auto_path: build/us_dc/prologue/undefined_syms_auto.txt
+  create_undefined_funcs_auto: True
+  undefined_funcs_auto_path: build/us_dc/prologue/undefined_funcs_auto.txt
+
+segments:
+  - name: header
+    type: header
+    start: 0x0
+
+  - name: prologue
+    type: code
+    start: 0x800
+    vram: 0x800E0000
+    align: 4
+    subsegments:
+      # 0x800E0000-0x800E02C3: main function, empty function, entry stub at 0x800E02B4
+      # (sets $gp to 0x800E02C4, jumps to 0x800E0000).
+      - [0x800, asm, prologue]
+      # 0x800E02C4 onward: zero bytes; start of data (where the stub points $gp). Variable
+      # extent not yet known, so kept as one data segment.
+      - [0xAC4, data, prologue_data]
+  - [0x1000]
