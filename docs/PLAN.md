@@ -61,6 +61,10 @@ Gate 3: at least 3 different game functions (not library functions) match exactl
 
 ## Phase 4: Sony libraries
 
+**Order change, 2026-11-30 (owner):** only chunks 4.1 to 4.3 run now; then phase 3 (with chunk 4.4, the C pipeline and remaining checks), phase 5, and the main work on Capcom's code. Chunks 4.5 to 4.7 (matching Sony code) move to the end, before Gate 8. See DECISIONS.md.
+
+Chunks approved by the owner 2026-11-30, each ending with a check before the next starts: 4.1 find the Sony code with the Ghidra PSX loader's signatures, method first proven on known routines; 4.2 record library versions; 4.3 split the main program's assembly at module boundaries (all 13 programs must still match, also from a fresh clone); 4.4 build the C pipeline and the integrity checks still marked planned (honest progress from the link map, approved-tools-only compile chain, agent sandbox), each self-tested; 4.5 find Sony's compiler and assembler settings on a 3-function pilot; 4.6 reuse sotn-decomp's matched C (AGPL-3.0, credited) where versions match, 3-function pilot first; 4.7 match the rest in batches of 10 or fewer, with full and clean build checks after each batch.
+
 Goal: identify and match the PSY-Q library code.
 
 Steps:

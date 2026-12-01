@@ -4,6 +4,20 @@ Newest first. Each entry: date, the decision, who decided, and why.
 
 ---
 
+## 2026-11-30: Capcom code first; Sony matching moves to the end (decided by the owner)
+
+1. **New order:** finish chunks 4.1 to 4.3 (find and name the Sony code, record library versions, split the assembly at module boundaries), then go straight to Capcom's code: phase 3 (Capcom compiler identification), phase 5 (10-function pilot), then the main work (small programs first, then the main program). Chunks 4.4 (C pipeline and remaining checks) moves with the first C, into phase 3. Chunks 4.5 to 4.7 (Sony compiler settings, reuse, matching) move to the end of the project, possibly largely by reuse from sozud/psy-q-decomp, sotn-decomp or BFM-decomp.
+2. **Why:** the owner's goals are the accessibility mod and a PC port. Both need Capcom's game code understood and in C; Sony's libraries are replaced in a port anyway (psxstack provides a replacement layer), and the PSY-Q decomp project is already matching them for the community. This replaces the earlier "full Sony match first" decision and the checkpoint after 4.2.
+3. **Meanwhile:** Sony code stays as clearly labelled assembly, counted openly in every progress statement as "Sony library, not yet C". The full match of Sony code remains required before the project is called complete (Gate 8).
+
+## 2026-11-30: Phase 4 plan and the no-sampling rule (decided by the owner)
+
+1. **Phase 4 chunks approved** (see PLAN.md): 4.1 find Sony code, 4.2 versions, 4.3 split assembly, 4.4 C pipeline and remaining checks, 4.5 Sony compiler settings pilot, 4.6 reuse sotn-decomp C, 4.7 match the rest.
+2. **Rule: never sample where a full check is possible.** Added to CLAUDE.md section 2 and INTEGRITY.md item 22. Raised by the owner's concern that spot-checking agent work could let errors linger.
+3. **Hand-written assembly** stays as assembly only with evidence (instructions the compiler never emits, no compiler prologue, or shipped as assembly), counted openly as such. Optionally a plain C description may sit beside it, clearly marked as documentation, never built, never counted.
+4. **Everything else becomes C**, Capcom's code included; Sony first by the earlier order decision.
+5. **Decision checkpoint after chunk 4.2.** Once RE1's Sony library versions are known, report how much is already matched by sozud/psy-q-decomp (MIT, targets PSY-Q 3.5, scripts for 3.3, 3.6, 4.0), sotn-decomp (AGPL-3.0, 3.3 and 3.5) and Druthulu/BFM-decomp (Brave Fencer Musashi, AGPL-3.0, fully matched); the owner then chooses between keeping "full Sony match first" and moving to Capcom's code first with Sony later. Also noted for the PC port: gascarcella/psxstack (MIT), a PC-port runtime with a PSY-Q replacement layer.
+
 ## 2026-11-30: Public release preparation (decided by the owner)
 
 1. **Disc note reworded neutrally:** the public documents say only that the owner owns the retail disc and the image used is verified byte-identical to the Redump dump. The original note is kept in private/PRIVATE_NOTES.md (ignored by git, backed up to the NAS).

@@ -7,7 +7,8 @@ every installed Python package), ghidra and ghidra-ext, all under the tools dire
 recorded in the manifest's "# root:" line (a tools directory under the home directory is
 recorded as ~/..., so the manifest names no user). A symbolic link is recorded as the SHA-256 of
 the text "SYMLINK " plus its target. Directories named __pycache__ are not hashed, because
-Python rewrites them when a tool runs.
+Python rewrites them when a tool runs. Files ending ".sla.lock" under ghidra are not hashed: Ghidra
+creates them while it runs (owner-approved 2026-11-30). Any other added file is still a failure.
 Default mode verifies: FAIL on every added, removed or changed file.
 --generate writes the manifest (only with the owner's approval: it is a protected file).
 Not covered: programs installed by Ubuntu packages (system python3, MIPS binutils, Java).
@@ -53,6 +54,8 @@ def scan(tools, need_all):
             dirnames[:] = sorted(d for d in dirnames if d != "__pycache__")
             links = [d for d in dirnames if os.path.islink(os.path.join(dirpath, d))]
             for fn in filenames + links:
+                if root == "ghidra" and fn.endswith(".sla.lock"):
+                    continue  # Ghidra's temporary lock files while it runs (owner-approved 2026-11-30)
                 full = os.path.join(dirpath, fn)
                 found[os.path.relpath(full, tools)] = digest(full)
     return found

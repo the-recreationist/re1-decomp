@@ -192,6 +192,15 @@ expect "tools: flags a re-pointed symbolic link" 1 "venv/link: changed" tm
 ln -sfn file.txt "$TOOLS/venv/link"
 echo "more cache" > "$TOOLS/src/pkg/__pycache__/other.pyc"
 expect "tools: restored tools pass; __pycache__ is ignored as documented" 0 "0 FAIL" tm
+# Ghidra's runtime lock files are ignored (owner-approved 2026-11-30); other added files are not.
+echo "lock" > "$TOOLS/ghidra/x.sla.lock"
+expect "tools: a Ghidra .sla.lock file is ignored" 0 "0 FAIL" tm
+echo "lock" > "$TOOLS/gcc/x.sla.lock"
+expect "tools: a .sla.lock outside ghidra is still flagged" 1 "gcc/x.sla.lock: added" tm
+rm "$TOOLS/gcc/x.sla.lock"
+echo "new" > "$TOOLS/ghidra/x.sla"
+expect "tools: any other added file under ghidra is still flagged" 1 "ghidra/x.sla: added" tm
+rm "$TOOLS/ghidra/x.sla" "$TOOLS/ghidra/x.sla.lock"
 mv "$TOOLS/mkpsxiso" "$T/held_dir"
 expect "tools: --generate with a tool folder missing is exit 2" 2 "tool directory missing" tm --generate --tools "$TOOLS"
 mv "$T/held_dir" "$TOOLS/mkpsxiso"

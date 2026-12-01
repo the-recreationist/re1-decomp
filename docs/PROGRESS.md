@@ -10,7 +10,17 @@
 - Functions in STUBBORN.md: 0
 - Measured match rate: not yet measured (set at Gate 5).
 
+## PROJECT PAUSED (2026-11-30, owner's decision)
+
+The owner paused RE1 to look at accessibility mods for other games first. Everything is committed, pushed to GitHub, and backed up to the NAS. To resume: read CLAUDE.md, this file, DECISIONS.md (newest first) and KNOWLEDGE.md, run tools-setup/build_all.sh (13 of 13 must match) and tools/integrity/run_all.sh.
+
+Where it stopped: Gate 2 passed (all 13 programs rebuild byte for byte from assembly). Phase 4 chunk 4.1 done: Sony library code identified (research/sony_identification_us_dc.md). Next steps in order: 4.2 record library versions in KNOWLEDGE.md (signature evidence is in the 4.1 report), 4.3 split the main program's assembly at the module boundaries, then phase 3 (Capcom compiler identification, with chunk 4.4: C pipeline and remaining integrity checks), phase 5 pilot, and the main work on Capcom's code. Sony matching is at the end of the project.
+
+Open items: two Sony names unresolved (80069814 GsSortObject5 or GsSortObject5J; 800681F0 GsSetRefView2 or GsSetRefViewUnit); five unnamed gaps inside the LIBSND range 800827CC to 800875BF; the GitHub publishing token expires about 2026-12-30 (renew with C:\NAS_work\re1-tools\gh_browser_flow.py, kept outside the repository). Functions matched: 0.
+
 ## Session log
+
+2026-11-30, session 1 continued (phase 4.1). Sony code identified with Ghidra 12.2 headless and the ghidra_psx_ldr PSY-Q signatures, method proven on known routines (ResetGraph, DrawSync, ClearOTag, CdSearchFile). Main program: Capcom code 0x80011CA0 to 0x8005EF2B; Sony code 0x8005EF2C to 0x8008AACB in one block; 275 high-confidence library objects, 687 named function addresses. Overlays: only the 24-byte start-up object at each entry point. Full independent re-check of all 1314 identifications against their signature bytes: 1314 confirmed, 0 mismatches; the main session re-ran it with identical output. Signature evidence for versions: LIBAPI, LIBCARD, LIBGPU, LIBCD, LIBGTE 3.7; LIBC, LIBC2, LIBGS, LIBETC, LIBPRESS 3.7 or 4.0; LIBSND, LIBSPU 3.3. Hand check found one wrong first name (8008A12C is SpuWrite, not SpuRead). Ghidra fix (owner-approved): execute permission restored on its native helpers (my unpacking mistake), the tool check now ignores Ghidra's .sla.lock files, and Ghidra's rebuilt mips32le.sla was recorded after confirming its source files are unchanged. All 136 self-test cases and all 7 checks pass.
 
 2026-11-30, session 1 continued (published). The repository was published at https://github.com/the-recreationist/re1-decomp, starting from a cleaned first commit (36e8ec5): all 7 integrity checks passed on it, no game data in any of its files, and no private details. The earlier development history is kept privately on the owner's NAS. Next: phase 4, identifying and matching the Sony library code.
 

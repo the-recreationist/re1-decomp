@@ -31,6 +31,7 @@ Full details are in `docs/TESTING.md`. The core rules:
 2. **Pilot before batch.** Before any long run (more than 10 functions, or more than about an hour unattended), run the same procedure on 3 functions first, verify them fully, and only then continue.
 3. **Verify every batch.** Every batch ends with the full build and checksum check. If the checksum fails, stop immediately. Do not continue to the next batch. Find the cause, fix it, or report it.
 4. **Small batches.** Commit verified work in small groups (10 functions or fewer per commit, or one file), so a mistake can be found and undone cleanly.
+6. **Never sample where a full check is possible (owner, 2026-11-30).** Every agent result is verified in full by automated checks, never by looking at a sample. Spot checks are allowed only for judgement calls a machine cannot make, and each must be backed by a full automated check later. Example: Sony function names are re-checked in full against their signatures by an independent script, and proven by matching later.
 5. **New tools get tested before use.** Any script or tool written for this project gets its own test against known input before it touches project files.
 
 ## 2a. Unattended runs
